@@ -52,12 +52,14 @@
   [ephoriab5 P.S. Ruslan Yablonskyi KN41 pages](https://ephoriab5.github.io/web/)
 
 * **Публічний URL API на Render:**  
-  [https://acoustic-watch-server.onrender.com/](https://acoustic-watch-server.onrender.com/)  
-  [https://acoustic-watch-server.onrender.com/api/sensors](https://acoustic-watch-server.onrender.com/api/sensors)  
-  [https://acoustic-watch-server.onrender.com/api/sensors/1](https://acoustic-watch-server.onrender.com/api/sensors/1)
+  [https://acoustic-watch-server-kdnd.onrender.com/](https://acoustic-watch-server-kdnd.onrender.com/)  
+  [https://acoustic-watch-server-kdnd.onrender.com/api/sensors](https://acoustic-watch-server-kdnd.onrender.com/api/sensors)  
+  [https://acoustic-watch-server-kdnd.onrender.com/api/sensors/1](https://acoustic-watch-server-kdnd.onrender.com/api/sensors/1)
 
 * **Скріншоти результатів виконання роботи:**  
   ![0](./images/10lab.png)
+  ![1](./images/10_1lab.png)
+  ![2](./images/10_2lab.png)
 
 ## Висновок
 Під час виконання лабораторної роботи було створено серверний застосунок «Акустична варта» на Node.js та Express. Закріплено навички створення Node.js-проєкту (`npm init -y`, `package.json`), встановлення npm-пакетів, використання ES-модулів (`"type": "module"`), створення GET-маршрутів, роботи з параметрами маршруту `req.params` та HTTP-кодами `200` і `404`, налаштування порту через `process.env.PORT`, запуску сервера через npm-скрипти `npm start` і `npm run dev`, а також розгортання серверного застосунку на Render.com з отриманням публічного URL API.
